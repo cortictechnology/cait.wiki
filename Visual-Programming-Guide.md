@@ -49,13 +49,12 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 
 <a href="https://github.com/cortictechnology/cait/blob/main/images/remove_face.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face.png" width="20%">	
 
-**Description:** Remove an existing face from the face recognition database. 
+**Description:** Remove an existing face from the face recognition database.  
 **Usage:** Can only be used in the main block. The person with the removed face becomes Unknown after calling the Face Recognize block.  
 **Example:**   
 <a href="https://github.com/cortictechnology/cait/blob/main/images/remove_face_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face_example.png" width="30%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png" width="20%">	
 
 **Description:** Detect objects in the scene, returns a list of detected object and their coordinates.  
 **Usage:** Can only be used in the main block. The result is returned in the form of a combination of dictionary and list, it can then be used with the dictionary and list blocks.  
@@ -63,8 +62,7 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 **Example:**   
 <a href="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png" width="40%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png" width="20%">	
 
 **Description:** Classify the current scene, returns the top 5 possible classes with corresponding confidences.  
 **Usage:** Can only be used in the main block. The result is returned in the form of a combination of dictionary and list, it can then be used with the dictionary and list blocks.  
@@ -72,51 +70,75 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 **Example:**   
 <a href="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png" width="40%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png" width="40%">	
 
 **Description:** Initialize the speech module, must call before using any other speech blocks.  
 **Usage:** Can only be used in a setup block. Use can choose to use online or on-device mode. If using online mode, a google cloud account must be associated with the system. The language option is only available in online mode.  
 **Example:**   
-<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png" width="40%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/listen.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/listen.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/listen.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/listen.png" width="20%">	
 
 **Description:** Listen for the user's speech through a microphone, then converts the speech to text.  
 **Usage:** Can only be used in the main block. The result is returned as a string.  
 **Return Data Example:**  ```"Hi, nice to meet you"```.  
 **Example:**   
-<a href="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png" width="30%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png" width="30%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/say.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/say.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/say.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/say.png" width="20%">	
 
 **Description:** Takes in a text and generates voice from it.  
 **Usage:** Can only be used in the main block.  
 **Example:**   
-<a href="https://github.com/cortictechnology/cait/blob/main/images/say_example.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/say_example.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/say_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/say_example.png" width="20%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png" width="30%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png" width="30%">	
 
 **Description:** Initialize the NLP module, must call before using any other NLP blocks.  
 **Usage:** Can only be used in a setup block. Users can choose to use different models trained on their own. Model training can be done by using the train_nlu_model.sh from the utils folder.  
 **Example:**   
-<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png" width="30%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png" width="30%">	
 * * *
-<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/analyze.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/analyze.png" width="20%">	
 
 **Description:** Takes in a text and analyze the user intention. It will also extract entity information from the text.  
 **Usage:** Can only be used in the main block. The result is returned in the form of a combination of dictionary and list, it can then be used with the dictionary and list blocks.  
 **Return Data Example:** ```{"confidence": 0.99, "entities": [{"entity_name": "person", "entity_value": "Michael"}], "topic": "user_give_name"}```.  
 **Example:**   
-<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png">
-<img src="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png" width="40%">	
 * * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_control.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_control.png" width="30%">	
 
+**Description:** Initialize the control module, must call before using any other control blocks.  
+**Usage:** Can only be used in a setup block. Users can choose to use the LEGO Mindstorms EV3 hub or the Robot Inventor Hub for their purposes.   
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_control_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_control_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_speed.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_speed.png" width="30%">	
+
+**Description:** Rotate a motor at a certain speed for a number of seconds.  
+**Usage:** Can only be used in the main block. Users can choose to use motor_A, motor_B, motor_C, or motor_D for their robot build. Speed can range from -100 to 100, with the negative sign being the direction of the rotation. Seconds can be 0 to inf.   
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_speed_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_speed_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_speed_group.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_speed_group.png" width="30%">	
+
+**Description:** Rotate a set of motors at a certain speed for a number of seconds simultaneously.  
+**Usage:** Can only be used in the main block. Users can choose to insert up to 4 motor speed blocks under this block for their robot build. Speed can range from -100 to 100, with the negative sign being the direction of the rotation. Seconds can be 0 to inf.   
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_speed_group_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_group_speed_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_angle.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_angle.png" width="30%">	
+
+**Description:** Rotate a motor for a certain degree.  
+**Usage:** Can only be used in the main block. Users can choose to use motor_A, motor_B, motor_C, or motor_D for their robot build. The degree can range from -inf to inf, with the negative sign being the direction of the rotation.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group.png" width="30%">	
+
+**Description:** Rotate a set of motors for certain degrees simultaneously.  
+**Usage:** Can only be used in the main block. Users can choose to insert up to 4 motor speed blocks under this block for their robot build. Degrees can range from -inf to inf, with the negative sign being the direction of the rotation.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group_example.png" width="30%">	
+* * *
