@@ -16,7 +16,7 @@ The first time you enter this address, you will be directed to a setup page, in 
 
 Next, you can test the functionality of any attached camera and audio device, to make sure you have connected the compatible ones.	
 
-<img src="../images/testhw.png" width="60%">	
+<img src="https://github.com/cortictechnology/cait/blob/main/images/testhw.png" width="60%">	
 
 After that, you will be asked to signup for a google cloud service account for voice-related service, and upload the account file to the device. A screencast of how to create a google cloud service account and download the account file is shown below.
 
