@@ -8,7 +8,7 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 
 ## Basic Blocks
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/setup.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/setup.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/setup.png" width="20%">	
 
 **Description:** This block performs initialization of A.I. components.  Every program needs to have a "setup" block.  It corresponds to the "setup" function in the converted Python code.  
 **Usage:** This block is usually placed above the "main" block.  
