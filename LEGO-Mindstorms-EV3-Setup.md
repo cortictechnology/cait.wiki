@@ -2,6 +2,10 @@ In order to control the EV3 motors with EV3 hub, you need to download and use th
 
 <img src="https://github.com/cortictechnology/cait/blob/main/images/ev3-microsd.jpg" width="60%">	
 
+Then, the Raspberry Pi 4B's USB C port to the USB port on the EV3 hub as shown below.
+
+<img src="https://github.com/cortictechnology/cait/blob/main/images/ev3-usb.jpg" width="60%">
+
 Please follow the screencast below to setup the EV3 hub to use with CAIT.
 
 [![EV3 setup](https://img.youtube.com/vi/RaqwDaRCB4A/2.jpg)](https://youtu.be/RaqwDaRCB4A)
