@@ -59,15 +59,15 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 
 **Description:** Detect objects in the scene, returns a list of detected object and their coordinates.  
 **Usage:** Can only be use in a main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
-**Return Data Example:**  {"name" : ["tv", "cellphone", "mouse"], "coordinate": [[0, 0, 10, 10], [10, 10, 120, 120], [20, 20, 40, 40], [30, 30, 70, 70]]}  
+**Return Data Example:**  ```{"name" : ["tv", "cellphone", "mouse"], "coordinate": [[0, 0, 10, 10], [10, 10, 120, 120], [20, 20, 40, 40], [30, 30, 70, 70]]}```.  
 **Example:**   
 <img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png" width="40%">	
 * * *
 
 <img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png" width="20%">	
 
-**Description:** Classify the current scene, returns the top 5 possibile classes with correspondign confidences.  
-**Usage:** Can only be use in a main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
+**Description:** Classify the current scene, returns the top 5 possible classes with corresponding confidences.  
+**Usage:** Can only be use in the main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
 **Return Data Example:**  {"names" : [["cellphone", 0.799], ["iPod", 0.088], ["remote control", 0.0034], ["water bottle", 0.0022], ["Band Aid", 0.0015]}  
 **Example:**   
 <img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png" width="40%">	
