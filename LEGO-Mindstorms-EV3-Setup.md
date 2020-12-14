@@ -1,6 +1,6 @@
 In order to control the EV3 motors with EV3 hub, you need to download and use the ev3dev image from here: https://www.ev3dev.org/docs/getting-started/. Insert the MicroSD card into the EV3 hub as shown below.
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/ev3-microsd.jpg" width="100%">	
+<img src="https://github.com/cortictechnology/cait/blob/main/images/ev3-microsd.jpg" width="60%">	
 
 Please follow the screencast below to setup the EV3 hub to use with CAIT.
 
