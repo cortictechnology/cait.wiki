@@ -14,7 +14,7 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 **Usage:** This block is usually placed above the "main" block.  
 * * *
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/main.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/main.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/main.png" width="20%">	
 
 **Description:** Main event loop. All program logic goes within this block.  
 **Usage:** Must be placed after a setup block.  
@@ -22,96 +22,101 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 
 ## AI Blocks
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_vision.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_vision.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_vision.png" width="20%">	
 
 **Description:** Initialize the vision module, must call before using any other vision blocks.  
 **Usage:** Can only be use in a setup block.  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/init_vision_example.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_vision_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_vision_example.png" width="20%">	
 * * *
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/recognize_face.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/recognize_face.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/recognize_face.png" width="20%">	
 
 **Description:** Detect and recognize the largest face in the scene.   
 **Usage:** Can only be use in a main block. Result is returned in the form of a dictionary, it can then be used with dictionary blocks.
-**Return Data Example:**  {"name" : "Michael", "coordinate": [0, 0, 10, 10]}  
+**Return Data Example:**  ```{"name" : "Michael", "coordinate": [0, 0, 10, 10]}```.  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/recognize_face_example.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/recognize_face_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/recognize_face_example.png" width="40%">	
 * * *
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/add_face.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/add_face.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/add_face.png" width="20%">	
 
 **Description:** Add a new face to the face recognition database.  
 **Usage:** Can only be use in a main block. The added face can be recognized with the Recognize Face block afterward.  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/add_face_example.png" width="30%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/add_face_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/add_face_example.png" width="30%">	
 * * *
 
-<img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face.png" width="20%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/remove_face.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face.png" width="20%">	
 
 **Description:** Remove an existing face from the face recognition database. 
 **Usage:** Can only be use in a main block. The person with the removed face becomes Unknown after calling the Face Recognize block.  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face_example.png" width="30%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/remove_face_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/remove_face_example.png" width="30%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect.png" width="20%">	
 
 **Description:** Detect objects in the scene, returns a list of detected object and their coordinates.  
 **Usage:** Can only be use in a main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
 **Return Data Example:**  ```{"name" : ["tv", "cellphone", "mouse"], "coordinate": [[0, 0, 10, 10], [10, 10, 120, 120], [20, 20, 40, 40], [30, 30, 70, 70]]}```.  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/object_detect_example.png" width="40%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image.png" width="20%">	
 
 **Description:** Classify the current scene, returns the top 5 possible classes with corresponding confidences.  
 **Usage:** Can only be use in the main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
 **Return Data Example:**  {"names" : [["cellphone", 0.799], ["iPod", 0.088], ["remote control", 0.0034], ["water bottle", 0.0022], ["Band Aid", 0.0015]}  
 **Example:**   
-<img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png" width="40%">	
+<a href="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/classify_image_example.png" width="40%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech.png" width="40%">	
 
 **Description:** Initialize the speech module, must call before using any other speech blocks.  
 **Usage:** Can only be use in a setup block. Use can choose to use online or on device mode. If using online mode, a google cloud accound must be associated with the system. Language option is only available in online mode.  
 **Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/init_speech_example.png" width="40%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/listen.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/listen.png" width="20%">	
 
 **Description:** Listen for user's speech through microphone, then converts the speech to text.  
 **Usage:** Can only be use in a main block. Result is returned as a string.  
 **Return Data Example:**  "Hi, nice to meet you"  
 **Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/listen_example.png" width="30%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/say.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/say.png" width="20%">	
 
 **Description:** Takes in a text and generate voice from it.  
 **Usage:** Can only be use in a main block.  
 **Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/say_example.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/say_example.png" width="20%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp.png" width="30%">	
 
 **Description:** Initialize the NLP module, must call before using any other NLP blocks.  
 **Usage:** Can only be use in a setup block. Users can choose to use different models trained on their own. Model training can be done by using the train_nlu_model.sh from the utils folder.  
 **Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/init_nlp_example.png" width="30%">	
 * * *
-
+<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/analyze.png" width="20%">	
 
 **Description:** Takes in a text and analyze the user intention. It will also extract entity information from the text.  
 **Usage:** Can only be use in a main block. Result is returned in the form of a combination of dictionary and list, it can then be used with dictionary and list blocks.  
 **Return Data Example:** {"confidence": 0.99, "entities": [{"entity_name": "person", "entity_value": "Michael"}], "topic": "user_give_name"}  
 **Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png">
 <img src="https://github.com/cortictechnology/cait/blob/main/images/analyze_example.png" width="40%">	
 * * *
 
