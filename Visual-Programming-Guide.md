@@ -142,3 +142,24 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 **Example:**   
 <a href="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/motor_angle_group_example.png" width="30%">	
 * * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_smarthome.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_smarthome.png" width="30%">	
+
+**Description:** Initialize the smart home module, must call before using any other smart home blocks.  
+**Usage:** Can only be used in a setup block.
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/init_smarthome_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_smarthome_example.png" width="20%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/light.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/light.png" width="30%">	
+
+**Description:** Control a smart light device.   
+**Usage:** Can only be used in the main block. Users need to setup and integrate their smart light devices first through the Home Assistant Webapp located at port 8123. After that, they can choose which smart light device to control. Currently, CAIT supports the following control action: ```Turn On, Turn Off, Toggle, Change Colour, Set Brightness```.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/light_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/light_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/speaker.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/speaker.png" width="30%">	
+
+**Description:** Control a smart speaker device.   
+**Usage:** Can only be used in the main block. Users need to setup and integrate their smart speaker devices first through the Home Assistant Webapp located at port 8123. After that, they can choose which smart speaker device to control. Currently, CAIT supports the following control action: ```Play Music, Pause Music, Volume Up, Volume Down```.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/speaker_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/speaker_example.png" width="30%">	
+* * *
