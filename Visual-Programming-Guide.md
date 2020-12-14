@@ -20,6 +20,51 @@ CAIT also offers a conversion tool to convert the visual code into either Jupyte
 **Usage:** Must be placed after a setup block.  
 * * *
 
+## Data Structure Blocks
+
+<a href="https://github.com/cortictechnology/cait/blob/main/images/create_dict.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/create_dict.png" width="20%">	
+
+**Description:** Create an empty Dictionary.    
+**Usage:** Can only be used in the main block.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/create_dict_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/create_dict_example.png" width="30%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_add_element.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_add_element.png" width="30%">	
+
+**Description:** Adds a key-value pair into an existing dictionary.   
+**Usage:** Can only be used in the main block.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_add_element_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_add_element_example.png" width="40%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_get_keys.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_get_keys.png" width="30%">	
+
+**Description:** Get a list of keys of an existing dictionary.   
+**Usage:** Can only be used in the main block.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_keys_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_keys_example.png" width="35%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_get_value.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_get_value.png" width="30%">	
+
+**Description:** Get the value of a key in an existing dictionary.   
+**Usage:** Can only be used in the main block. Returns None if the key does not exist in the dictionary.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_get_value_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_get_value_example.png" width="35%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_set_value.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_set_value.png" width="30%">	
+
+**Description:** Set the value of a key in an existing dictionary.   
+**Usage:** Can only be used in the main block. A new key-value pair is inserted into the dictionary if the key does not exist.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_set_value_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_set_value_example.png" width="35%">	
+* * *
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_remove_element.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_remove_element.png" width="30%">	
+
+**Description:** Remove a key-value pair from an existing dictionary.   
+**Usage:** Can only be used in the main block. Performs nothing if the key does not exist.  
+**Example:**   
+<a href="https://github.com/cortictechnology/cait/blob/main/images/dict_remove_element_example.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/dict_remove_element_example.png" width="35%">	
+* * *
+
 ## AI Blocks
 
 <a href="https://github.com/cortictechnology/cait/blob/main/images/init_vision.png"><img src="https://github.com/cortictechnology/cait/blob/main/images/init_vision.png" width="20%">	
