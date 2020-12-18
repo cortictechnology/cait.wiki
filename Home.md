@@ -1,4 +1,4 @@
-Welcome to the cait wiki!
+Welcome to the CAIT wiki!
 
 You can find all the information you need to start using CAIT here. We recommend you to go through the following guides in order.
 
